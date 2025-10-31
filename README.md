@@ -1,7 +1,7 @@
 
-# LocalizaFarma (PWA simples)
+# LocalizaFarma (PWA)
 
-Projeto: PWA puro (HTML/CSS/JS) que consulta farmácias próximas usando OpenStreetMap (Nominatim + Overpass API).
+Projeto: PWA (HTML/CSS/JS) que consulta farmácias próximas usando OpenStreetMap (Nominatim + Overpass API).
 
 ### Como usar localmente
 1. Descompacte o projeto e abra o `index.html` em um servidor estático (recomendado). Exemplo usando Python:
