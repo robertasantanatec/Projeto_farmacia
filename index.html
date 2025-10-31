@@ -1,0 +1,47 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0b6efd" />
+  <title>LocalizaFarma — Encontre farmácias perto de você</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icons/icon-192.png">
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-sA+e2mGkCw5gqC6Q6i0GQse1mA2l9v+0h8R0p2v6uH0=" crossorigin=""/>
+</head>
+<body>
+  <header class="app-header">
+    <h1>LocalizaFarma</h1>
+    <p class="tagline">Encontre farmácias próximas — PWA simples com API pública</p>
+  </header>
+  <main class="container">
+    <section class="controls">
+      <div class="search-row">
+        <input id="placeInput" placeholder="Digite cidade/rua (ex: Recife, Boa Viagem)">
+        <button id="searchBtn">Buscar</button>
+        <button id="nearBtn" title="Usar localização atual">Perto de mim</button>
+      </div>
+      <p id="status" class="status">Pronto</p>
+    </section>
+    <section class="content">
+      <div id="map" class="map"></div>
+      <aside class="results">
+        <h2>Farmácias encontradas</h2>
+        <ul id="list"></ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Dados via OpenStreetMap / Overpass API — App offline-friendly (cache)</small>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-o9N1j8p6tKQ7mF6JbznWZ2KkQb8Wg1f2s5v9gS+7h3o=" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>
